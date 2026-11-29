@@ -4,15 +4,15 @@ import { useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { ArrowLeft, Ban, CreditCard, Printer, RefreshCw, Save } from "lucide-react";
-import { isVersionConflict } from "@/lib/api-client";
+import { ArrowLeft, Ban, CreditCard, Eye, Printer, RefreshCw, Save } from "lucide-react";
+import { apiRequest, isVersionConflict } from "@/lib/api-client";
 import { apiErrorMessage } from "@/lib/api-errors";
 import { formatDateTime } from "@/lib/date";
 import { orderStatusOptions, requiresStatusConfirmation } from "@/lib/order-rules";
 import { queryKeys } from "@/lib/query-keys";
 import { adminService } from "@/services/admin-service";
 import type { OrderStatus, PaymentStatus } from "@/types/domain";
-import { Button, Card, ConfirmDialog, CurrencyText, EmptyState, ErrorState, Field, Input, PageHeader, Select, Skeleton, StatusBadge } from "@/components/ui";
+import { Button, Card, ConfirmDialog, CurrencyText, Dialog, EmptyState, ErrorState, Field, Input, PageHeader, Select, Skeleton, StatusBadge } from "@/components/ui";
 import { useToast } from "@/components/ui/toast";
 import { PermissionGate } from "@/components/shared/permission-gate";
 
@@ -29,6 +29,14 @@ export function OrderDetailPage() {
   const [reason, setReason] = useState("");
   const [payment, setPayment] = useState<PaymentStatus | "">("");
   const [paymentReason, setPaymentReason] = useState("");
+  const [preview, setPreview] = useState(false);
+  const receipt = useQuery({
+    queryKey: ["order-receipt-preview", params.id],
+    queryFn: async () => (await apiRequest<Response>(`/admin/pedidos/${params.id}/comanda?formato=texto`, { raw: true })).text(),
+    enabled: preview,
+    staleTime: 0,
+    gcTime: 0,
+  });
   const order = useQuery({ queryKey: queryKeys.order(params.id), queryFn: () => adminService.order(params.id) });
   const refresh = async () => { await order.refetch(); await client.invalidateQueries({ queryKey: ["admin-orders"] }); };
   const mutation = useMutation({
@@ -67,7 +75,10 @@ export function OrderDetailPage() {
 
   return <div>
     <Link className="back-link" href="/admin/pedidos"><ArrowLeft aria-hidden /> Voltar à fila</Link>
-    <PageHeader eyebrow={`Pedido #${data.id}`} title={data.cliente_nome || "Cliente"} description={`${data.tipo_entrega === "ENTREGA" ? "Entrega" : "Retirada"} · criado em ${formatDateTime(data.criado_em)}`} actions={<><Button variant="ghost" onClick={() => void refresh()}><RefreshCw aria-hidden /> Atualizar</Button><PermissionGate permission="impressoes.solicitar"><Button variant="secondary" loading={mutation.isPending} onClick={() => mutation.mutate("print")}><Printer aria-hidden /> Solicitar comanda</Button></PermissionGate></>} />
+    <PageHeader eyebrow={`Pedido #${data.id}`} title={data.cliente_nome || "Cliente"} description={`${data.tipo_entrega === "ENTREGA" ? "Entrega" : "Retirada"} · criado em ${formatDateTime(data.criado_em)}`} actions={<><Button variant="ghost" onClick={() => void refresh()}><RefreshCw aria-hidden /> Atualizar</Button><PermissionGate permission="impressoes.listar"><Button variant="ghost" onClick={() => setPreview(true)}><Eye aria-hidden /> Visualizar comanda</Button></PermissionGate><PermissionGate permission="impressoes.solicitar"><Button variant="secondary" loading={mutation.isPending} onClick={() => mutation.mutate("print")}><Printer aria-hidden /> Solicitar comanda</Button></PermissionGate></>} />
+    <Dialog open={preview} onOpenChange={setPreview} title="Visualizar comanda" description="Prévia para conferência. Nenhuma impressão será solicitada." footer={<Button variant="secondary" onClick={() => setPreview(false)}>Fechar</Button>}>
+      {receipt.isFetching ? <Skeleton className="skeleton--card" /> : receipt.isError ? <ErrorState compact title="Comanda indisponível" description="Não foi possível carregar a prévia." action={<Button onClick={() => void receipt.refetch()}>Tentar novamente</Button>} /> : <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere", maxHeight: "60vh", overflowY: "auto", fontFamily: "monospace" }}>{receipt.data}</pre>}
+    </Dialog>
     <div className="order-detail-grid">
       <div className="stack">
         <Card className="admin-card"><div className="order-detail-status"><div><small>Status do pedido</small><StatusBadge status={data.status} /></div>{data.status_pagamento && <div><small>Pagamento</small><StatusBadge status={data.status_pagamento} /></div>}<div><small>Total</small><CurrencyText value={data.total || data.valor_total} /></div></div></Card>

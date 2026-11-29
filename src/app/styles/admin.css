@@ -786,16 +786,13 @@
     -webkit-line-clamp: 3;
   }
 
-  /* Limita visualmente descrições muito grandes sem deixá-las
-     aumentar todos os cards da grade. */
+  /* Preserva a descrição completa e as quebras cadastradas. */
   .admin-shell--workspace :is(.manual-order-workspace, .catalog-workspace)
     .catalog-grid .catalog-card__description {
-    display: -webkit-box;
+    display: block;
     min-height: 4.65em;
-    overflow: hidden;
-    overflow-wrap: break-word;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
   }
 
   /* O preço fica sempre no rodapé do conteúdo e o botão de ação

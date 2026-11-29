@@ -1,0 +1,17 @@
+import { describe, expect, it } from "vitest";
+import { formatOrderItemLabel } from "./order-item-label";
+
+describe("formatOrderItemLabel", () => {
+  it("distingue produtos com o mesmo nome em categorias diferentes", () => {
+    expect(formatOrderItemLabel({ categoria_nome_snapshot: "Crepes salgados", produto_nome_snapshot: "Calabresa" })).toBe("Crepes salgados — Calabresa");
+    expect(formatOrderItemLabel({ categoria_nome_snapshot: "Pizzas salgadas", produto_nome_snapshot: "Calabresa" })).toBe("Pizzas salgadas — Calabresa");
+  });
+
+  it("usa tipo como alternativa para pedidos antigos sem categoria", () => {
+    expect(formatOrderItemLabel({ tipo_produto_snapshot: "CREPE", produto_nome_snapshot: "Calabresa" })).toBe("CREPE — Calabresa");
+  });
+
+  it("preserva o nome quando o pedido não possui categoria nem tipo", () => {
+    expect(formatOrderItemLabel({ produto_nome_snapshot: "Item legado" })).toBe("Item legado");
+  });
+});

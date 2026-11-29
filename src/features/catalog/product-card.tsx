@@ -14,7 +14,7 @@ export function ProductCard({ product, menuReturnPath }: { product: Product; men
         <ProductImage product={product} sizes="(min-width: 77rem) 27rem, (min-width: 64rem) calc((100vw - 23rem) / 2), (min-width: 36rem) calc((100vw - 3rem) / 2), calc(100vw - 2rem)" />
       </div>
       <div className="product-card__body">
-        <div><h4>{product.nome}</h4>{product.descricao && <p>{product.descricao}</p>}</div>
+        <div><h4>{product.nome}</h4>{product.descricao && <p style={{ whiteSpace: "pre-wrap", display: "block", overflow: "visible" }}>{product.descricao}</p>}</div>
         <div className="product-card__foot">
           <div><small>A partir de</small><CurrencyText value={product.preco_base} /></div>
           <Link href={href} onClick={() => saveMenuPosition(menuReturnPath, window.scrollY)} aria-label={`${actionLabel} ${product.nome}`}>

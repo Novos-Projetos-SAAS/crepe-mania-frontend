@@ -734,8 +734,8 @@
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
       "status": "pronta",
-      "bytes": 141524,
-      "sha256": "2be8a8858da40d2b0014835bb0036d3ed50b54210412b7968bde4e289d782db2"
+      "bytes": 233424,
+      "sha256": "e601fa6d582d1eb5fae4cb99370df0c17c793ee8d6d8ec68bd23c48b36fc0252"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
@@ -744,8 +744,8 @@
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
       "status": "pronta",
-      "bytes": 216194,
-      "sha256": "080ea4c97d331166339096d125e6e1666cf9aed811693157d69fa2d742a93698"
+      "bytes": 295940,
+      "sha256": "23dfc75e8ccef29499cf3f66d6c3e3b3fdb7e199cfc4d891a2a3111b9a49fc55"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
@@ -754,8 +754,8 @@
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
       "status": "pronta",
-      "bytes": 192440,
-      "sha256": "8329943e86e0f361f1e7fa67407c0aaa034b3b545b9fe4d4db29b6fd75289af5"
+      "bytes": 267994,
+      "sha256": "2ca8fae5f38a75da1d1b549196db346546fef98954a4e93f7469bc31f172c9f3"
     }
   ]
 }

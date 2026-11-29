@@ -19,7 +19,7 @@ describe('imagens do catálogo inicial', () => {
 
   it('contém arquivos WebP válidos para todos os itens prontos', async () => {
     const ready = manifest.produtos.filter((item) => item.status === 'pronta');
-    expect(ready).toHaveLength(68);
+    expect(ready).toHaveLength(71);
     for (const item of ready) {
       const bytes = await readFile(resolve(process.cwd(), item.arquivo));
       const metadata = await sharp(bytes).metadata();
@@ -32,9 +32,11 @@ describe('imagens do catálogo inicial', () => {
     }
   });
 
-  it('deixa sem arquivo os sete produtos aguardando confirmação', async () => {
+  it('deixa sem arquivo apenas as quatro bebidas aguardando confirmação', async () => {
     const pending = manifest.produtos.filter((item) => item.status === 'pendente');
-    expect(pending).toHaveLength(7);
+    expect(pending.map((item) => item.nome)).toEqual([
+      'Guaraná 2 Litros', 'Coca-Cola 2 Litros', 'Coca-Cola 600ml', 'Coca-Cola Lata',
+    ]);
     for (const item of pending) await expect(access(resolve(process.cwd(), item.arquivo))).rejects.toThrow();
   });
 });

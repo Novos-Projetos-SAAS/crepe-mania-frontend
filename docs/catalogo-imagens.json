@@ -5,15 +5,6 @@
   "observacoes": [
     {
       "produtos": [
-        "Barca P",
-        "Barca M",
-        "Barca G"
-      ],
-      "categoria": "crepes-no-copo-e-barcas",
-      "motivo": "O cartaz de barcas associa P a 5 copos, M a 4 e G a 3, com preços na ordem inversa à esperada; confirmar tamanho e composição antes de publicar imagem."
-    },
-    {
-      "produtos": [
         "Guaraná 2 Litros",
         "Coca-Cola 2 Litros",
         "Coca-Cola 600ml",
@@ -742,7 +733,9 @@
       "tipo": "CREPE",
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
-      "status": "pendente"
+      "status": "pronta",
+      "bytes": 141524,
+      "sha256": "2be8a8858da40d2b0014835bb0036d3ed50b54210412b7968bde4e289d782db2"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
@@ -750,7 +743,9 @@
       "tipo": "CREPE",
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
-      "status": "pendente"
+      "status": "pronta",
+      "bytes": 216194,
+      "sha256": "080ea4c97d331166339096d125e6e1666cf9aed811693157d69fa2d742a93698"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
@@ -758,7 +753,9 @@
       "tipo": "CREPE",
       "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
       "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
-      "status": "pendente"
+      "status": "pronta",
+      "bytes": 192440,
+      "sha256": "8329943e86e0f361f1e7fa67407c0aaa034b3b545b9fe4d4db29b6fd75289af5"
     }
   ]
 }

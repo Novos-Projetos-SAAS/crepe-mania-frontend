@@ -1693,3 +1693,27 @@
     min-width: 0;
   }
 }
+
+
+/* Keep the white category strip flush with the hero at all breakpoints. */
+@media screen {
+  .public-menu .public-menu__section {
+    padding-top: 0;
+  }
+
+  .site-shell > .public-menu .public-menu__section > .container > .menu-tools {
+    padding-block: 0.25rem 0.45rem;
+    background: #fff;
+    /* Extend the white paint to the viewport edges without changing layout. */
+    box-shadow: 0 0 0 100vmax #fff;
+    clip-path: inset(0 -100vmax);
+  }
+}
+
+/* Mobile: inset category content, keeping the white sticky strip full-width. */
+@media screen and (max-width: 47.999rem) {
+  .site-shell > .public-menu .public-menu__section > .container > .menu-tools > .category-rail {
+    padding-inline: 1rem;
+    scroll-padding-inline: 1rem;
+  }
+}

@@ -109,6 +109,9 @@
   --text: #291630;
   --text-muted: #66576e;
   --border: #eaddeb;
+  background: #fff;
+}
+.public-menu .public-menu__section {
   background:
     radial-gradient(ellipse at 52% 10%, rgb(62 13 89 / 9%), transparent 54%),
     var(--background);
@@ -143,7 +146,7 @@
   background-repeat: no-repeat;
   color: #fff;
   border-color: transparent;
-  box-shadow: 0 18px 38px rgb(28 3 42 / 27%);
+  box-shadow: none;
 }
 @media (min-width: 48rem) {
   .public-menu .menu-intro {
@@ -323,7 +326,11 @@
 .site-shell .site-header nav .cart-link:hover {
   background: var(--cm-purple-dark);
 }
-.site-shell .site-header nav .cart-link span {
+.site-shell .site-header nav .cart-link > :is(.cart-link__label, .cart-link__subtotal) {
+  background: transparent;
+  color: inherit;
+}
+.site-shell .site-header nav .cart-link > strong {
   background: var(--cm-gold);
   color: var(--cm-purple-deep);
 }

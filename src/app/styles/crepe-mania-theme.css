@@ -323,7 +323,11 @@
 .site-shell .site-header nav .cart-link:hover {
   background: var(--cm-purple-dark);
 }
-.site-shell .site-header nav .cart-link span {
+.site-shell .site-header nav .cart-link > :is(.cart-link__label, .cart-link__subtotal) {
+  background: transparent;
+  color: inherit;
+}
+.site-shell .site-header nav .cart-link > strong {
   background: var(--cm-gold);
   color: var(--cm-purple-deep);
 }

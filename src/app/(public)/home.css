@@ -1709,3 +1709,11 @@
     clip-path: inset(0 -100vmax);
   }
 }
+
+/* Mobile: inset category content, keeping the white sticky strip full-width. */
+@media screen and (max-width: 47.999rem) {
+  .site-shell > .public-menu .public-menu__section > .container > .menu-tools > .category-rail {
+    padding-inline: 1rem;
+    scroll-padding-inline: 1rem;
+  }
+}

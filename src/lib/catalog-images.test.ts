@@ -10,7 +10,7 @@ describe('imagens do catálogo', () => {
     expect(manifest.total).toBe(88);
     expect(manifest.produtos).toHaveLength(88);
     expect(new Set(manifest.produtos.map((item) => item.categoria)).size).toBe(12);
-    // Carne Louca, Costela Desfiada e Pizza já existiam no catálogo histórico.
+    // Carne Louca e Costela Desfiada também têm cadastros históricos na mesma categoria.
     expect(new Set(manifest.produtos.map((item) => `${item.categoria}/${item.nome}`)).size).toBe(85);
     expect(new Set(manifest.produtos.map((item) => item.arquivo)).size).toBe(85);
     const newProducts = manifest.produtos.filter((item) => 'id' in item);

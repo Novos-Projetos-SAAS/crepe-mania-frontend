@@ -5,12 +5,16 @@ import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import manifest from '../../docs/catalogo-imagens.json';
 
-describe('imagens do catálogo inicial', () => {
-  it('mapeia 75 produtos sem caminhos compartilhados entre categorias', () => {
-    expect(manifest.produtos).toHaveLength(75);
-    expect(new Set(manifest.produtos.map((item) => item.categoria)).size).toBe(11);
-    expect(new Set(manifest.produtos.map((item) => `${item.categoria}/${item.nome}`)).size).toBe(75);
-    expect(new Set(manifest.produtos.map((item) => item.arquivo)).size).toBe(75);
+describe('imagens do catálogo', () => {
+  it('mapeia 88 produtos e reutiliza apenas as três fotos aprovadas das barcas', () => {
+    expect(manifest.total).toBe(88);
+    expect(manifest.produtos).toHaveLength(88);
+    expect(new Set(manifest.produtos.map((item) => item.categoria)).size).toBe(12);
+    // Carne Louca, Costela Desfiada e Pizza já existiam no catálogo histórico.
+    expect(new Set(manifest.produtos.map((item) => `${item.categoria}/${item.nome}`)).size).toBe(85);
+    expect(new Set(manifest.produtos.map((item) => item.arquivo)).size).toBe(85);
+    const newProducts = manifest.produtos.filter((item) => 'id' in item);
+    expect(newProducts.map((item) => item.id)).toEqual(Array.from({ length: 13 }, (_, index) => index + 76));
     for (const item of manifest.produtos) {
       expect(item.arquivo).toMatch(/^public\/images\/produtos\/[a-z-]+\/[a-z0-9-]+\.webp$/);
       expect(item.url).toBe(`https://crepe-mania.vercel.app/${item.arquivo.slice('public/'.length)}`);
@@ -19,7 +23,7 @@ describe('imagens do catálogo inicial', () => {
 
   it('contém arquivos WebP válidos para todos os itens prontos', async () => {
     const ready = manifest.produtos.filter((item) => item.status === 'pronta');
-    expect(ready).toHaveLength(71);
+    expect(ready).toHaveLength(84);
     for (const item of ready) {
       const bytes = await readFile(resolve(process.cwd(), item.arquivo));
       const metadata = await sharp(bytes).metadata();

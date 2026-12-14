@@ -701,94 +701,94 @@
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Crepe no Copo P",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-p.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-p.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-p-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-p-palito.webp",
       "status": "pronta",
-      "bytes": 144176,
-      "sha256": "ac47c0a6d42a40c301a393e6b229b7f7c500e002cdc08b8fac71796776acee6f"
+      "bytes": 125750,
+      "sha256": "1f49b20455a2adc09a6e45cfb7ce937d24937e67d0bf37ead9a15d199708c1d5"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Crepe no Copo M",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-m.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-m.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-m-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-m-palito.webp",
       "status": "pronta",
-      "bytes": 175052,
-      "sha256": "973c3435572b7050d21e8e9cb92c4c026b669fe043095ec2ac092215bb0638aa"
+      "bytes": 171628,
+      "sha256": "6768513b051cad7a7083ce908361f9ff45ce57a45ea41f8a6b9c6544000f5ff9"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Crepe no Copo G",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-g.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-g.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-g-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/crepe-no-copo-g-palito.webp",
       "status": "pronta",
-      "bytes": 190246,
-      "sha256": "4ddbb3660a6dc3f322708168902f55c6619ad9364aa21ee4f24013c0e95ec46f"
+      "bytes": 179444,
+      "sha256": "56914ebb14871a300ad60029ea5edacba0e4ff004fbc6d3ba0d5d0a4e19a8997"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Barca P",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p-palito.webp",
       "status": "pronta",
-      "bytes": 233424,
-      "sha256": "e601fa6d582d1eb5fae4cb99370df0c17c793ee8d6d8ec68bd23c48b36fc0252"
+      "bytes": 237934,
+      "sha256": "a1fe7f6cd1c8416fbe2e1b4bcc254d4a9902431a23f8ad28db45d6fe3ac409d8"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Barca M",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m-palito.webp",
       "status": "pronta",
-      "bytes": 295940,
-      "sha256": "23dfc75e8ccef29499cf3f66d6c3e3b3fdb7e199cfc4d891a2a3111b9a49fc55"
+      "bytes": 286272,
+      "sha256": "d663731c3c42b9a2a7bc30c7e783f20e1a3301256352d2752437ce649c0c8fb9"
     },
     {
       "categoria": "crepes-no-copo-e-barcas",
       "nome": "Barca G",
       "tipo": "CREPE",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g-palito.webp",
       "status": "pronta",
-      "bytes": 267994,
-      "sha256": "2ca8fae5f38a75da1d1b549196db346546fef98954a4e93f7469bc31f172c9f3"
+      "bytes": 246444,
+      "sha256": "2a35a0091eff00f627c4c698e7b16f91004f93ddca060c7f7ae129b6a8d37d2a"
     },
     {
       "id": 76,
       "categoria": "barcas",
       "nome": "Barca P - Copo de Crepes",
       "tipo": "OUTRO",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-p-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-p-palito.webp",
       "status": "pronta",
-      "bytes": 233424,
-      "sha256": "e601fa6d582d1eb5fae4cb99370df0c17c793ee8d6d8ec68bd23c48b36fc0252"
+      "bytes": 237934,
+      "sha256": "a1fe7f6cd1c8416fbe2e1b4bcc254d4a9902431a23f8ad28db45d6fe3ac409d8"
     },
     {
       "id": 77,
       "categoria": "barcas",
       "nome": "Barca M - Copo de Crepes",
       "tipo": "OUTRO",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-m-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-m-palito.webp",
       "status": "pronta",
-      "bytes": 295940,
-      "sha256": "23dfc75e8ccef29499cf3f66d6c3e3b3fdb7e199cfc4d891a2a3111b9a49fc55"
+      "bytes": 286272,
+      "sha256": "d663731c3c42b9a2a7bc30c7e783f20e1a3301256352d2752437ce649c0c8fb9"
     },
     {
       "id": 78,
       "categoria": "barcas",
       "nome": "Barca G - Copo de Crepes",
       "tipo": "OUTRO",
-      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
-      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g.webp",
+      "arquivo": "public/images/produtos/crepes-no-copo-e-barcas/barca-g-palito.webp",
+      "url": "https://crepe-mania.vercel.app/images/produtos/crepes-no-copo-e-barcas/barca-g-palito.webp",
       "status": "pronta",
-      "bytes": 267994,
-      "sha256": "2ca8fae5f38a75da1d1b549196db346546fef98954a4e93f7469bc31f172c9f3"
+      "bytes": 246444,
+      "sha256": "2a35a0091eff00f627c4c698e7b16f91004f93ddca060c7f7ae129b6a8d37d2a"
     },
     {
       "id": 79,

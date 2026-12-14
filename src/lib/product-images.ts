@@ -2,9 +2,9 @@ import type { Product } from "@/types/domain";
 type ProductImageSource = Pick<Product, "nome" | "descricao" | "imagem_url">;
 
 const bundledBarcaImages = new Map([
-  ["Barca P", "/images/produtos/crepes-no-copo-e-barcas/barca-p.webp"],
-  ["Barca M", "/images/produtos/crepes-no-copo-e-barcas/barca-m.webp"],
-  ["Barca G", "/images/produtos/crepes-no-copo-e-barcas/barca-g.webp"],
+  ["Barca P", "/images/produtos/crepes-no-copo-e-barcas/barca-p-palito.webp"],
+  ["Barca M", "/images/produtos/crepes-no-copo-e-barcas/barca-m-palito.webp"],
+  ["Barca G", "/images/produtos/crepes-no-copo-e-barcas/barca-g-palito.webp"],
 ]);
 
 export function resolveDemoProductImage(product: ProductImageSource) {

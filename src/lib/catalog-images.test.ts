@@ -36,6 +36,12 @@ describe('imagens do catálogo', () => {
     }
   });
 
+  it('usa fotos com crepes no palito nos copos e nas barcas', () => {
+    const corrected = manifest.produtos.filter((item) => item.categoria === 'crepes-no-copo-e-barcas' || item.categoria === 'barcas');
+    expect(corrected).toHaveLength(9);
+    for (const item of corrected) expect(item.arquivo).toMatch(/-palito\.webp$/);
+  });
+
   it('deixa sem arquivo apenas as quatro bebidas aguardando confirmação', async () => {
     const pending = manifest.produtos.filter((item) => item.status === 'pendente');
     expect(pending.map((item) => item.nome)).toEqual([
